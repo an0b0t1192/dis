@@ -3,7 +3,7 @@ name: Build SickoMenu Android
 on:
   push:
     branches:
-      - main
+      - master
   workflow_dispatch:
 
 permissions:
