@@ -59,6 +59,11 @@ add_library(CoreTools SHARED
     ${ANDROID_COMPAT_SOURCES}
 )
 
+# Keep the CMake target named CoreTools, but emit libSickoMenu.so on Android.
+set_target_properties(CoreTools PROPERTIES
+    OUTPUT_NAME "SickoMenu"
+)
+
 target_include_directories(CoreTools PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}"
     "${CMAKE_CURRENT_SOURCE_DIR}/android/compat"
